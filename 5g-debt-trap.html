@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5G Debt Trap Case Study | Khadija_Nakid</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            transition: background 0.5s ease, color 0.5s ease, border-color 0.5 ease;
+        }
+
+        body{
+            background-color: #E8A7A1;
+            color: #333333;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: inherit;
+            font-weight: 600;
+        }
+        .theme-panel {
+            display: flex;
+            gap: 15px;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 10px 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .theme-btn {
+            padding: 8px 18px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: white;
+        }
+
+        .btn-airtel {background-color: #D62328;}
+        .btn-jio {background-color: #0F62AC;}
+        .btn-vi {background-color: #E31837;}
+
+        .dashboard-window {
+            background: #FFFFFF;
+            border-radius: 16px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+            padding: 25px;
+            margin-bottom: 40px;
+        }
+        .dashboard-img-placeholder {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid #E2E8F0;
+        }
+        
+        .case-study-card {
+            background: #FFFFFF;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        .case-study-card h1{
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            color: #1A202c;
+        }
+        .case-study-card h2{
+            font-size: 1.4rem;
+            margin:30px 0 15px 0;
+            color: #2D3748;
+        }
+        .case-study-card p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #4A5568;
+            margin-bottom: 15px;
+        }
+        .tech-tags {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .tech-pill {
+            background: #F7FAFC;
+            border: 1px solid #E2E8F0;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="index.html" class="back-link">← Close & Return Portfolio</a>
+
+            <div class="theme-panel">
+                <button class="theme-btn btn-airtel" onclick="switchTheme('airtel')">Overview of Airtel</button>
+                <button class="theme-btn btn-jio" onclick="switchTheme('jio')">Overview of Jio</button>
+                <button class="theme-btn btn-vi" onclick="switchTheme('vi')">Overview of Vi</button>
+            </div>
+        </header>
+        <div class="dashboard-window">
+            <img id="dashboard-display" src="Airtel_Dashboard.png" alt="Telecom Analytics Dashboard" class="dashboard-img-placeholder">
+        </div>
+        <div class="case-study-card">
+            <h1>The 5G Debt Trap: Telecom Market Stability</h1>
+            <p>This business intelligence environment evaluates the financial stress and market sensitivity indices across major competitive infrastructures following massive 5G capital expansion waves.</p>
+
+            <h2>Analytics Engineering Approach</h2>
+            <p>Using advanced SQL ecosystems to isolate historical trading liquidity and Python to model price trajectories, the processed data arrays were mapped into highly refined interactive dashboard structures.</p>
+
+            <div class="tech-tags">
+                <span class="tech-pill">SQL Architecture</span>
+                <span class="tech-pill">Python Engine</span>
+                <span class="tech-pill">Power BI Visualization</span>
+            </div>
+        </div>
+    </div>
+    <script>
+        function switchTheme(company) {
+            const body = document.body;
+            const displayImage = document.getElementById('dashboard-display');
+
+            if (company === 'airtel') {
+                body.style.backgroundColor = '#E8A7A1'; 
+                displayImage.src = 'Airtel_Dashboard.png';
+            } else if (company === 'jio') {
+                body.style.backgroundColor = '#BCCADA'; 
+                displayImage.src = 'Jio_Dashboard.png'; // Verified matching name
+            } else if (company === 'vi') {
+                body.style.backgroundColor = '#FCDD9B'; 
+                displayImage.src = 'VI_Dashboard.png';  // Verified matching uppercase extension
+            }
+        }
+    </script>
+    
+</body>
+</html>

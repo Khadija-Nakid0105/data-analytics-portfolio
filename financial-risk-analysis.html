@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forensic Analytics Case Study | Khadija_Nakid</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body{
+            background-color: #060b13;
+            color: #f3f4f6;
+            line-height: 1.7;
+            padding-bottom: 5rem;
+        }
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 10%;
+            background: rgba(6, 11, 19, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .back-link {
+            color: #00a2ff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: opacity 0.3s;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Layout Main Wrapper */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 120px 20px 0 20px;
+        }
+
+        .project-header {
+            margin-bottom: 3.5rem;
+        }
+
+        .project-header p {
+            color: #00a2ff;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-header h1 {
+            font-size: 2.8rem;
+            color: #ffffff;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .meta-tags {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .tag {
+            background: rgba(0, 162, 255, 0.08);
+            border: 1px solid rgba(0, 162, 255, 0.2);
+            color: #00a2ff;
+            font-size: 0.85rem;
+            padding: 6px 14px;
+            border-radius: 8px;
+            font-weight: 500;
+        }
+
+        /* Dashboard Visual Display Grid */
+        .dashboard-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            margin-bottom: 4rem;
+        }
+
+        .dashboard-card {
+            background: rgba(255, 255, 255, 0.01);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .dashboard-card h3 {
+            font-size: 1.3rem;
+            color: #ffffff;
+            margin-bottom: 1rem;
+            border-left: 3px solid #00a2ff;
+            padding-left: 10px;
+        }
+
+        .dashboard-img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            display: block;
+        }
+
+        /* Technical Case Analysis Layout */
+        .analysis-section {
+            background: rgba(30, 41, 59, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            border-radius: 16px;
+            padding: 40px;
+        }
+
+        .analysis-block {
+            margin-bottom: 2.5rem;
+        }
+
+        .analysis-block:last-child {
+            margin-bottom: 0;
+        }
+
+        .analysis-block h2 {
+            font-size: 1.6rem;
+            color: #ffffff;
+            margin-bottom: 1.2rem;
+            font-weight: 600;
+        }
+
+        .analysis-block p {
+            color: #9ca3af;
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+        }
+
+        .insights-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+
+        .insights-list li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 12px;
+            color: #e5e7eb;
+            font-size: 1rem;
+        }
+
+        .insights-list li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #00a2ff;
+            font-weight: bold;
+        }
+
+        .highlight-blue {
+            color: #00a2ff;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">Khadija.</a>
+        <a href="index.html" class="back-link">Back to Portfolio</a>
+    </nav>
+
+    <div class="container">
+        <header class="project-header">
+            <p>Case Study</p>
+            <h1>High-Risk Financial Transactions & Compliance Intelligence</h1>
+            <div class="meta-tags">
+                <span class="tag">Anti-Money Laundering (AML)</span>
+                <span class="tag">Power BI infrastructuress</span>
+                <span class="tag">Risk Score logic</span>
+            </div>
+        </header>
+
+        <section class="dashboard-grid">
+            <div class="dashbaord-card">
+                <h3>View 1:Transaction Overview Layer</h3>
+                <img src="BlackMoney1.png" alt="BlackMoney1.png" class="dashboard-img">
+            </div>
+            <div class="dashbaord-card">
+                <h3>View 2 : Compliance & Risk Exposure Analysis</h3>
+                <img src="BlackMoney2.png" alt="BlackMoney2.png" class="dashboard-img">
+            </div>
+        </section>
+
+        <section class="analysis-section">
+            <div class="analysis-block">
+                <h2>Project Objective</h2>
+                <p>Corporate financial tracking landscapes frequently generate millions of points of data where high-risk anomalies hide in plain sight. This analytical framework was built to parse massive transaction histories, isolate high-probability financial crime patterns, and map global compliance exposure for forensic investigators.</p>
+            </div>
+
+            <div class="analysis-block">
+                <h2>Core Data & Logic Discoveries</h2>
+                <p>By engineering calculated flags and evaluating risk tiers across multiple vectors, the following institutional insights were extracted:</p>
+                <ul class="insights-list">
+                    <li><span class="highlight-blue">The Unreported Gap:</span>Isolated a major structural vulnerability showing that <span class="highlight-blue">80.03%</span>of detected high-risk activities went entirely unreported to regulatory authorities.</li>
+                    <li><span class="highlight-blue">Vector Vulnerability:</span> Identified that "Luxury Goods" and "Finance" channels represent the highest relative ratios of illicit transaction patterns globally.</li>
+                    <li><span class="highlight-blue">Shell Infrastructure:</span> Mapped capital velocity concentrations across high-density nodes, tracking systemic shell company involvements across countries like China, Brazil, and South Africa.</li>
+                    <li><span class="highlight-blue">Risk Scoring Thresholds:</span> Structured logical metrics to automatically partition legal transactions from high-threat instances where the baseline Risk Score exceeded 7.</li>
+                </ul>
+            </div>
+
+            <div class="analysis-block">
+                <h2>Technical Excecution Background</h2>
+                <p>The backend calculations were structured using advanced logical criteria in Excel to link and refine transaction profiles, ensuring data integrity before mapping. The front-end interaction layer was constructed inside Power BI, leveraging advanced sorting mechanics, high-density tree maps, cross-filtering matrices, and custom parameters to keep performance rapid and responsive for end-user compliance audits.</p>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>

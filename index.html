@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khadija Nakid | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body{
+            background-color: #060b13;
+            color: #f3f4f6;
+            overflow-x: hidden;
+        }
+
+        nav{
+            position: fixed;
+            top: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 10%;
+            background: rgba(6, 11, 19, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            z-index: 1000;
+        }
+
+        nav .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        nav ul{
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        nav ul li a {
+            color: #9ca3af;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.3s case;
+        }
+
+        nav ul li a:hover{
+            color: #00a2ff;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+            padding: 0 10%;
+            padding-top: 80px;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero-content h3 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            color:#f3f4f6;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #00a2ff;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-content p {
+            color: #9ca3af;
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 2.5rem;
+        }
+
+        .btn-container{
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .btn-filled {
+            background: #00a2ff;
+            color: #ffffff;
+            padding: 12px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(0, 162, 255 , 0.3);
+            transition: all 0.3s ease;
+            border: 1px solid #00a2ff;
+        }
+
+        .btn-filled:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 162, 255, 0.5);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: #00a2ff;
+            padding: 12px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            border: 1px solid #00a2ff;
+            transition: all 0.3s ease;
+        }
+
+        .btn-outline:hover {
+            background: rgba(0, 162, 255, 0.08);
+            transform: translateY(-2px);
+        }
+
+       
+
+        .social-icons-container .social-icon {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: #9ca3af; /* Clean grey icon color */
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+
+/* Brightens to your signature blue when hovered over */
+        .social-icons-container .social-icon:hover {
+            color: #00a2ff;
+            border-color: #00a2ff;
+            box-shadow: 0 0 10px rgba(0, 162, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .hero-graphic-side {
+            width: 100%;
+            height: 80%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+       .animate-profile{
+        width: 380px;
+        height: 380px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 1px solid #4b5563;
+        box-shadow: 0 0px 25px rgba(93, 127, 147, 0.5);
+        filter: contrast(1.1) brightness(1  );
+        z-index: 2;
+        position: relative;
+        opacity: 0;
+        animation: smoothFadeIn 1.5s ease-out forwards;
+
+       }
+       @keyframes smoothFadeIn {
+        0% {
+            opacity: 0;
+            transform: translateY(30px) scale(0.9);
+        }
+        100% {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+       }
+
+        section {
+            padding: 6rem 10%;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2{
+            font-size: 2.2rem;
+            color: #f3f4f6;
+            margin-bottom: 0.5rem;
+        }
+        .section-header p {
+            color: #00a2ff;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+        }
+
+        .journey-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .journey-column h3{
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            color: #f3f4f3;
+            border-left: 3px solid #00a2ff;
+            padding-left: 0.8rem;
+        }
+
+        .journey-box {
+            background: rgba(30, 41, 59, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 1.8rem;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            transition: border-color 0.3s ease;
+        }
+        .journey-box :hover{
+            border-color: rgba(0,162, 255, 0.3);
+        }
+
+        .journey-box .date {
+            color: #00a2ff;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .journey-box h4{
+            font-size: 1.1rem;
+            margin-bottom: 0.4rem;
+        }
+        .journey-box p {
+            color: #9ca3af;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .skills-grid{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .skill-item h4{
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.95rem;
+            color: #f3f4f6;
+            margin-bottom: 0.6rem;
+            font-weight: 500;
+        }
+
+        .skill-bar-bg {
+            background: rgba(255, 255, 255, 0.05);
+            width: 100%;
+            height: 6px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .skill-bar-fill {
+            background: #00a2ff;
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* Forces exactly 2 boxes per row */
+            gap: 30px;
+            max-width: 1100px;
+            margin: 50px auto 0 auto;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+
+        .project-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 2px solid rgba(255, 255, 255, 0.08); /* Clean, visible border lines */
+            border-radius: 16px;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; /* Pushes content to top, tools to bottom */
+            min-height: 260px;
+            text-decoration: none; /* Crucial: Stops text from turning blue or underlined */
+            color: inherit; /* Inherits your clean text colors */
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+            cursor: pointer;
+        }
+        .project-card:hover {
+            background: rgba(255, 255, 255, 0.04);
+            border-color: #00a2ff;
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px rgba(0, 162, 255, 0.08);
+        }
+
+        .project-card h3 {
+            color: #ffffff;
+            font-size: 1.5rem;
+            margin: 0 0 14px 0;
+            font-weight: 600;
+        }
+
+        .project-card p {
+            color: #a0aec0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+        .card-footer {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 25px; /* Ensures spacing below the description text */
+        }
+        .tools-label {
+            color: #ffffff;
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+        .project-tags {
+            display: flex;
+            gap: 8px;
+        }
+       
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+
+        .tag {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: #ffffff;
+            font-size: 0.8rem;
+            padding: 5px 12px;
+            border-radius: 8px;
+            font-weight: 500;
+        }
+
+/* Subtle style differences for empty boxes */
+        .placeholder-card {
+            opacity: 0.4;
+            border-style: dashed; /* Dotted lines to match unbuilt states */
+            cursor: default;
+            pointer-events: none; /* Disables clicking on empty projects */
+        }
+       
+
+        .contact-form-contianer {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(30, 41, 59, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            padding: 2.5rem;
+            border-radius: 16px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group input, .form-group textarea {
+            background: #0b131f;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 12px 16px;
+            border-radius: 8px;
+            color: #f3f4f6;
+            outline: none;
+            font-size: 0.95rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: #00a2ff;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #4b5563;
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.02);
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <nav>
+        <div class="logo">Khadija_Nakid.</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h3>Hi, I'm Khadija</h3>
+            <h1>Data Analytics Specialist</h1>
+            <p>Specializing in building custom business intelligence environments and interactive dashboard layers. I construct professional tracking interfaces using Python, Advanced Excel, and SQL ecosystems to turn complex matrices into clear options.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-filled">Hire Me</a>
+                <a href="#contact" class="btn-outline">Let's Talk</a>
+            </div>
+            <div class="social-icons-container" style="display: flex; gap: 15px; margin-top: 25px;">
+                <a href="https://www.linkedin.com/in/khadija-nakid-analytics" target="_blank" class="social-icon" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <a href="https://github.com/Khadija-Nakid0105" target="_blank" class="social-icon" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="mailto:khadijanakid157@gmail.com" class="social-icon" title="Email Me">
+                    <i class="far fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-graphic-side">
+            <div class="glow-avatar-bg"></div>
+            <img src="Khadija_Nakid.png" alt="Khadija_Nakid" class="animate-profile">
+        </div>
+    </section>
+
+    <section id="journey" style="background: #04080f;">
+        <div class="section-header">
+            <p>History</p>
+            <h2>My Journey</h2>
+        </div>
+        <div class="journey-grid">
+            <div class="journey-column">
+                <h3>Education</h3>
+                <div class="journey-box">
+                    <div class="date">Current Track</div>
+                    <h4>Data Science Specialization</h4>
+                    <p>Advanced study focusing on relational data logic, predictive analytics frameworks, and Python engineering structures at I-Tech.</p>
+                </div>
+                <div class="journey-box">
+                    <div class="date">HSC PASS</div>
+                    <h4>Higher Secondary Certification</h4>
+                    <p>Core commerce and financial background focused on corporate accounting, economic logic.</p>
+                </div>
+            </div>
+            <div class="journey-column">
+                <h3>Aspirations</h3>
+                <div class="journey-box">
+                    <div class="date">Target Focus</div>
+                    <h4>Business Intelligence Analytics</h4>
+                    <p>Deploying programmatic configurations to simplify and streamline corporate dashboard layouts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="section-header">
+            <p>Proficiency</p>
+            <h2>My Skills</h2>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <h4><span>Advanced Excel</span> <span>95%</span></h4>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+            </div>
+            <div class="skill-item">
+                <h4><snap>Power BI Visualization</snap><snap>90%</snap></h4>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+            </div>
+            <div class="skill-item">
+                <h4><snap>SQL</snap> <snap>80%</snap></h4>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 75%;"></div></div>
+            </div>
+            <div class="skill-item">
+                <h4><snap>Python</snap> <snap>90%</snap></h4>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%;"></div></div>
+            </div>
+        </div>
+    </section>
+    <section id="projects" style="background: #04080f;">
+        <div class="section-header">
+            <p>Work Showcase</p>
+            <h2>Recent Projects</h2>
+        </div>
+        <div class="projects-grid">
+            <a href="5g-debt-trap.html" target="_blank" class="project-card">
+                <div class="card-content">
+                    <h3>The 5G Debt Trap</h3>
+                    <p>An interactive business intelligence environment mapping capital expansion, market sensitivity indices, and trading liquidity across major Indian telecom infrastructures.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="tools-label">Tools:</span>
+                    <div class="project-tags">
+                        <span class="tag">Power BI</span>
+                    </div>        
+                </div>
+            </a>
+        </div>
+        <div class="projects-grid">
+            <a href="financial-risk-analysis.html" class="project-card">
+                <div class="card-content">
+                    <h3>Forensic Analytics Hub: AML & Risk Exposure</h3>
+                    <p>An industry-grade compliance interface engineered to isolate systemic risk in massive transaction volumes. Identified critical market vulnerabilities, including a hidden truth where 80.03% of high-risk corporate anomalies went completely unreported by authorities.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="tools-label">Tools:</span>
+                    <div class="project-tags">
+                        <span class="tag">Power BI</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-header">
+            <p>Connection</p>
+            <h2>Contact Me</h2>
+        </div>
+        <div class="contact-form-container">
+            <form id="portfolioContactForm" action="https://api.web3forms.com/submit" method="post">
+
+                <input type="hidden" name="access_key" value="ba7919e6-dd52-4b5b-8308-b47920a0b57d">
+                <input type="hidden" name="redirect" value="https://web3forms.com/success"
+
+                <div class="form-row" style="display: flex; gap: 20px; margin-bottom: 20px;">
+                    <div class="form-group" style="flex: 1;">
+                        <input type="text" name="firstName" placeholder="First Name" required style="width:100%;">
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <input type="text" name="lastName" placeholder="Last Name" required style="width: 100%;">
+                    </div>
+                </div>
+                
+                <div class="form-group" style="margin-bottom: 20px;">
+                    <input type="email" name="email" placeholder="Email Address" required style="width: 100%;">
+                </div>
+
+                <div class="form-group" style="margin-bottom: 20px;">
+                    <textarea name="message" rows="5" placeholder="Your Message........." required style="width: 100%; resize: vertical;"></textarea>
+                </div>
+
+                <button type="submit" class="btn-filled" style="width: 100%; border: none; cursor: pointer;">
+                    Send Connection Request
+                </button>
+                <div id="successBox" style="display: none; margin-top:2-px; padding: 15px; background: rgba(0, 162, 255 , 0.1); border: 1px solid #00a2ff; border-radius: 8px; text-align: center;">
+                    <p style="color: #00a2ff; font-weight: 600; margin: 0;">Connection Request Send Successfully! I'll get back to you soon.</p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Khadija. Designed for Business Analytics.
+    </footer>
+</body>
+</html>
